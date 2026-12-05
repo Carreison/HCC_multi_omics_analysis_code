@@ -12,13 +12,6 @@ Raw data processing
 
 The proteomics and phosphoproteomics Excel files are used as inputs for `02_Rdata_organization`.
 
-## Data Availability
-
-- Raw transcriptome and whole-exome sequencing data: HRA016731.
-- Raw proteomics and phosphoproteomics data: OMIX015023.
-- Clinical information: `HCC_PVTT_clinical_combined.xlsx`.
-- Proteomics quantification table: `LQ_human.xlsx`.
-- Phosphoproteomics quantification table: `LPST_human.xlsx`.
 
 ## Directory Structure
 
