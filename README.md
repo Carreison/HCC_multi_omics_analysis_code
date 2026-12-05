@@ -173,3 +173,8 @@ After all required intermediate Rdata files are available in `data/processed/`, 
 ## Reproducibility Statement
 
 This repository provides the custom analysis and figure-generation scripts used in the study. Third-party software was run using the versions and parameters specified in the Key Resources Table and Methods. Raw sequencing, proteomics, and phosphoproteomics data can be accessed through the accession numbers listed above. Clinical information and restricted-access data should be shared in accordance with applicable ethical and data-sharing requirements.
+
+## License
+
+The original code in this repository is licensed under the MIT License.
+See the LICENSE file for details. Third-party code retains its original license.
