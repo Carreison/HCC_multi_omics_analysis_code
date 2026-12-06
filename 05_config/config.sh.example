@@ -1,8 +1,0 @@
-# Copy to config.local.sh and edit values. Do not commit config.local.sh.
-PROJECT_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
-RNA_PROJECT_DIR="${PROJECT_ROOT}/data/rna"
-RNA_RESOURCE_DIR="${PROJECT_ROOT}/references/rna"
-WES_PROJECT_DIR="${PROJECT_ROOT}/data/wes"
-WES_RESOURCE_DIR="${PROJECT_ROOT}/references/wes"
-WES_SAMPLES="29N 31P 33N 34T 48T 54N"
-WES_PATIENTS="29 31 33 34 48 53 54 56 58 60 61 62 65 66 68 69 70 73 74"
